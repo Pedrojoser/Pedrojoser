@@ -1,44 +1,63 @@
-# 👋 ¡Hola! Soy Pedro Romero
+<div align="center">
 
-Soy un **estudiante de Ingeniería de Sistemas** en la **Universidad Adventista de Colombia (UNAC)**, apasionado por el **análisis de datos**, la **inteligencia de negocios** y el **desarrollo de software con impacto social**.
-Creo en la tecnología como herramienta para mejorar comunidades y optimizar procesos.
+# 👋 ¡Hola, soy Pedro Romero!
+
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=0A66C2\&center=true\&vCenter=true\&width=500\&lines=Desarrollador+en+formación;Apasionado+por+la+tecnología;Impulsando+la+innovación+con+propósito)
+
+</div>
+
+🎓 Estudiante de **Ingeniería de Sistemas** en la **Universidad Adventista de Colombia (UNAC)**.
+💡 Apasionado por el **análisis de datos**, la **inteligencia de negocios** y el **desarrollo de software con propósito**.
+🌱 Creo firmemente que la tecnología puede transformar comunidades y mejorar nuestro entorno.
 
 ---
 
 ## 🚀 Sobre mí
 
-* 🎯 Enfocado en proyectos de **Business Intelligence**, **Python** y **Java con Maven**.
-* 💡 Me interesa la **automatización**, la **IA aplicada a la educación** y el **desarrollo sostenible**.
-* 🌱 Actualmente aprendiendo: *Power BI*, *Docker* y *GitHub Actions*.
-* 💬 Me gusta compartir ideas y ayudar a otros estudiantes a crecer en tecnología.
+✨ Me considero una persona curiosa, creativa y perseverante.
+💻 Disfruto aprender nuevas tecnologías y aplicarlas en proyectos reales.
+🧩 Mis áreas de interés incluyen:
+
+* **Business Intelligence (BI)**
+* **Python** y **Java con Maven**
+* **Automatización con GitHub Actions**
+* **Docker** y **Power BI**
 
 ---
 
-## 🧩 Proyectos Destacados
+## 💼 Proyectos Destacados
 
-🔹 [EcoCampus Lite](https://github.com/Pedrojoser/ecocampus-lite) — App para reportar problemas en la universidad y analizarlos con BI.
-🔹 [Gestor de Productos](https://github.com/Pedrojoser/gestor-productos) — Proyecto Java con integración continua (CI/CD) y cobertura JaCoCo.
-🔹 [MiChat](https://github.com/Pedrojoser/michat) — Aplicación de mensajería simple con frontend y backend en contenedores Docker.
+🔹 **[EcoCampus Lite](https://github.com/Pedrojoser/ecocampus-lite)**
+Aplicación para reportar y analizar problemas dentro de la universidad, con enfoque en sostenibilidad y comunidad.
 
-> 📌 Puedes fijar estos proyectos en tu perfil desde la pestaña **“Pinned repositories”**.
+🔹 **[Gestor de Productos](https://github.com/Pedrojoser/gestor-productos)**
+Proyecto en Java con Maven e integración continua. Permite gestionar productos con filtros y reportes.
+
+🔹 **[MiChat](https://github.com/Pedrojoser/michat)**
+App de mensajería ligera creada con frontend y backend en contenedores Docker.
 
 ---
 
 ## 🌐 Conecta conmigo
 
-* 💼 [LinkedIn](https://www.linkedin.com/in/pedrojoser)
-* 📧 **[pedro.romero@example.com](mailto:pedro.romero@example.com)**
-* 🐦 [Twitter](https://twitter.com/pedrojoser)
+📧 **[pedro.romero@example.com](mailto:pedro.romero@example.com)**
+💼 [LinkedIn](https://www.linkedin.com/in/pedrojoser)
+🐦 [Twitter](https://twitter.com/pedrojoser)
 
 ---
 
 ## 🛠️ Lenguajes y Herramientas
 
-![Python](https://img.shields.io/badge/Python-3.10-blue)
-![Java](https://img.shields.io/badge/Java-Maven-red)
-![PowerBI](https://img.shields.io/badge/PowerBI-Data%20Analysis-yellow)
-![GitHub](https://img.shields.io/badge/GitHub-Automation-black)
-![Docker](https://img.shields.io/badge/Docker-Containerization-blue)
+|                         🐍 Python                        |                        ☕ Java                        |                               🐳 Docker                              |                               📊 Power BI                               |                            🧠 GitHub                            |
+| :------------------------------------------------------: | :--------------------------------------------------: | :------------------------------------------------------------------: | :---------------------------------------------------------------------: | :-------------------------------------------------------------: |
+| ![Python](https://img.shields.io/badge/Python-3.10-blue) | ![Java](https://img.shields.io/badge/Java-Maven-red) | ![Docker](https://img.shields.io/badge/Docker-Containerization-blue) | ![PowerBI](https://img.shields.io/badge/PowerBI-Data%20Analysis-yellow) | ![GitHub](https://img.shields.io/badge/GitHub-Automation-black) |
+
+---
+
+## ✨ Frase que me inspira
+
+> *“El código no solo resuelve problemas, también crea oportunidades.”* 🚀
+
 
 ---
 
